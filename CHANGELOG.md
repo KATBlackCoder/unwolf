@@ -5,7 +5,7 @@ All notable changes to unwolf are listed here. The format follows
 [Semantic Versioning](https://semver.org/) (before 1.0, a minor version may
 break the API).
 
-## [0.2.0] - Unreleased
+## [0.2.0] - 2026-11-18
 
 This version prepares the library for use in applications: the breaking
 changes are grouped here so that later 0.2.x versions only add things.
@@ -80,7 +80,7 @@ changes are grouped here so that later 0.2.x versions only add things.
   experimental repacking, as a library and the `unwolf` command. Rust port of
   UberWolf / UberWolfCli.
 
-[0.2.0]: https://github.com/KATBlackCoder/unwolf/compare/v0.1.2...HEAD
+[0.2.0]: https://github.com/KATBlackCoder/unwolf/compare/v0.1.2...v0.2.0
 [0.1.2]: https://github.com/KATBlackCoder/unwolf/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/KATBlackCoder/unwolf/compare/v0.1.0...v0.1.1
 [0.1.0]: https://github.com/KATBlackCoder/unwolf/releases/tag/v0.1.0
